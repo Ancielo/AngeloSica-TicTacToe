@@ -8,6 +8,10 @@ package tittactoejdk8;
  * al numero di celle contenenti O più 1.
  * @invariant
  * Se il numero di X è uguale al numero di O,
+ * bro è una prova
+ * prova
+ * limea
+ * mam
  * il prossimo giocatore è il giocatore X;
  * altrimenti il prossimo giocatore è O.
  */
@@ -18,7 +22,7 @@ public class Board {
     public static final int CELL_NONE=0;
     /**
      * @brief Costante usata per indicare che una cella contiene
-     *        il mark X.
+     *      il msrk X.
      */
     public static final int CELL_X=1;
     /**
